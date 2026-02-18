@@ -1,0 +1,9 @@
+{
+  "status": "Received - Not Accepted",
+  "notes": "We were unable to process the uploaded document. Please ensure it is a clear, complete photo or scan of your council tax bill and try again.",
+  "processing_time_seconds": 8.69,
+  "extracted_fields": null,
+  "calculations": null,
+  "needs_manual_review": false,
+  "validation_details": {}
+}
